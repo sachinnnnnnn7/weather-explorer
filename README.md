@@ -33,8 +33,8 @@
 
 ### 1. Clone this Repository
 
-``bash
-git clone https://github.com/your-username/weather-explorer.git
+bash
+git clone https://github.com/sachinnnnnnn7/Weather-Explorer.git
 cd weather-explorer
 
 ---
